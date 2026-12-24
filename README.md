@@ -24,7 +24,7 @@ de-identification actually holds up against re-identification. CONFIDE Desktop p
 
 ## CONFIDE Desktop for Mac
 
-[Download v0.1.0 for Apple silicon](https://github.com/glebis/confide/releases/download/v0.1.0/CONFIDE-arm64.zip) · [Guide and demo](https://confide.salient.community/app/) · [Release notes and checksums](https://github.com/glebis/confide/releases/tag/v0.1.0)
+[Download v0.1.0 for Apple silicon](https://github.com/glebis/confide/releases/download/v0.1.0/CONFIDE-arm64.zip) · [App website and demo](https://confide-app.salient.community/) · [Release notes and checksums](https://github.com/glebis/confide/releases/tag/v0.1.0)
 
 Unzip and move CONFIDE to Applications. Start with the fictional sample. Install the tools you want in **Models and Tools**. Downloads require internet access and separate disk space. Once installed, the local detectors can work offline. Qwen3 is optional and its weights are separate. See [component notices](desktop/app/backend/locked/NOTICES.md).
 
