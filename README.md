@@ -20,12 +20,33 @@
 
 CONFIDE is a **local-first, privacy-first** toolkit and benchmark for de-identifying
 **psychotherapy and coaching session transcripts** — and for measuring how well that
-de-identification actually holds up against re-identification. Everything runs on your
-own machine; raw client data never leaves it.
+de-identification actually holds up against re-identification. CONFIDE Desktop processes documents locally on your Mac.
+
+## CONFIDE Desktop for Mac
+
+[Download v0.1.0 for Apple silicon](https://github.com/glebis/confide/releases/download/v0.1.0/CONFIDE-arm64.zip) · [Guide and demo](https://confide.salient.community/app/) · [Release notes and checksums](https://github.com/glebis/confide/releases/tag/v0.1.0)
+
+Unzip and move CONFIDE to Applications. Start with the fictional sample. Install the tools you want in **Models and Tools**. Downloads require internet access and separate disk space. Once installed, the local detectors can work offline. Qwen3 is optional and its weights are separate. See [component notices](desktop/app/backend/locked/NOTICES.md).
+
+Automatic checks can miss identifying details or mask unrelated words. Review the entire output, especially when a detector is missing. This tool cannot guarantee anonymity or regulatory compliance. Use fictional examples in bug reports.
+
+For development on an Apple silicon Mac, use Python 3.11 and the Rust toolchain declared in [Cargo.toml](desktop/app/desktop/Cargo.toml). Install the test dependencies from [the lock file](desktop/app/ci/test-lock.txt) in a virtual environment. From `desktop/`, run `bash app/ci/check-mac.sh` and then `bash app/ci/stage-mac.sh` for an unsigned local build.
 
 The premise: to *understand* a problem with AI, the transcript has to be shared with a
 model — so first it must be made safe to share. CONFIDE both does that (the anonymizer)
 and tells you, honestly, when it isn't enough (the benchmark + the attacks).
+
+## Work with Gleb Kalinin
+
+I’m [Gleb Kalinin](https://glebkalinin.com/), the creator of CONFIDE. If your team
+wants to use AI with sensitive notes, bring a fictional example of your workflow.
+We’ll trace where the text goes, decide what can stay on your machine, and work
+through the details a detector might miss.
+
+**[Book a 75-minute AI consultation with Gleb · €150](https://cal.com/kalinin/coaching-session)**
+
+For a larger project, [hire me to help your team](https://glebkalinin.com/#consulting).
+You can also [support CONFIDE on Ko-fi](https://ko-fi.com/kalinin).
 
 ## Why this exists
 
@@ -183,13 +204,10 @@ re-identification recipe.
 
 ## License & citation
 
-- **Code** — MIT. **Data & docs** (the synthetic corpora, gold, and documentation) —
-  Creative Commons Attribution 4.0 (CC-BY-4.0). See [`LICENSE`](https://github.com/glebis/confide/blob/main/LICENSE). Use it, fork it,
-  improve it; please credit and keep the synthetic-data notices intact.
-- **The one external slice** — EN-real comes from `ai4privacy/pii-masking-300k` and is
-  carried under *that* dataset's own license (see the provenance note above), not CONFIDE's.
-  Its gold, caches, and results are **not redistributed**; `python -m confide_eval.data.fetch_ai4privacy`
-  builds it locally under ai4privacy's license.
+- **Code** is available under the [MIT License](LICENSE).
+- **Synthetic data and project documentation** use [CC BY 4.0](docs/DATA-LICENSE.md).
+  See [dataset credits and third-party terms](docs/DATA-LICENSE.md#third-party-material)
+  for JayGuard and the optional ai4privacy evaluation data.
 - **Citing CONFIDE** — until a paper exists, cite the repository: *Gleb Kalinin and CONFIDE
   contributors, "CONFIDE: a therapy-transcript de-identification benchmark and red team,"
   2026, https://github.com/glebis/confide*. It is research-grade, **not** peer-reviewed; cite

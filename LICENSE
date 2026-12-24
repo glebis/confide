@@ -1,4 +1,4 @@
-MIT License (code) — CONFIDE
+MIT License
 
 Copyright (c) 2026 Gleb Kalinin and CONFIDE contributors
 
@@ -19,20 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-----------------------------------------------------------------------------
-DATA LICENSE (synthetic datasets)
-
-The synthetic, fictional datasets in this repository — sessions-ru/*.jsonl,
-sessions-en/* (curated synthetic portion), and the answer keys — are licensed
-under Creative Commons Attribution 4.0 International (CC-BY-4.0).
-https://creativecommons.org/licenses/by/4.0/
-
-EXCEPTION: the EN-real evaluation slice is derived from
-ai4privacy/pii-masking-300k and is governed by THAT dataset's license — consult
-its dataset card before redistribution. It is included here only as a small
-in-distribution sanity check.
-
-This benchmark is volunteer-built and NOT clinically or scientifically
-validated; passing it is NOT HIPAA/GDPR compliance. See DISCLAIMER.md and
-docs/ETHICS.md.

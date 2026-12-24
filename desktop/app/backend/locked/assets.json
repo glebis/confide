@@ -1,0 +1,61 @@
+{
+  "urchade/gliner_multi_pii-v1": {
+    "revision": "1fcf13e85f4eef5394e1fcd406cf2ca9ea82351d",
+    "files": {
+      "gliner_config.json": [
+        478,
+        "2088bee85f50849dea2ab4cf411ab5cf3aaaf7c8a45c23412035978b2bc02801"
+      ],
+      "pytorch_model.bin": [
+        1155900362,
+        "3003753fba99e40645cf088c7367a2c6211fc174897dc64f1f9c147c29d18d2d"
+      ]
+    }
+  },
+  "microsoft/mdeberta-v3-base": {
+    "revision": "a0484667b22365f84929a935b5e50a51f71f159d",
+    "files": {
+      "config.json": [
+        579,
+        "bcffcd343dc5efa5ef2d5a58d2b405eed108f01cc45b48d0a907b333ec41801f"
+      ],
+      "spm.model": [
+        4305025,
+        "13c8d666d62a7bc4ac8f040aab68e942c861f93303156cc28f5c7e885d86d6e3"
+      ],
+      "tokenizer_config.json": [
+        52,
+        "3f3978e0c036f2c2588cac34a6047cbb0af0b0dc1814254e291028529805496d"
+      ]
+    }
+  },
+  "openai/privacy-filter": {
+    "revision": "7ffa9a043d54d1be65afb281eddf0ffbe629385b",
+    "files": {
+      "config.json": [
+        3039,
+        "b2b26a4a4a000639ad30b0c264adbefe365bdb567fbd7bb27303b8c438375bd1"
+      ],
+      "model.safetensors": [
+        2798989498,
+        "06f66b87650b988b04e218285f9fe3df6a4943416b6ffa8171f07bc56cf12a9d"
+      ],
+      "model.sig": [
+        8685,
+        "cb1f2ba7878e0796a2ae9fe338d307245da483d59552fe2b688293cbeb1c1414"
+      ],
+      "tokenizer.json": [
+        27868174,
+        "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3"
+      ],
+      "tokenizer_config.json": [
+        234,
+        "6c14af9ce1a284d3c3c5146b26efe4cd589c68e1dd4e9d94455606ec911ba774"
+      ],
+      "viterbi_calibration.json": [
+        372,
+        "bbc8611ef08a55ed72d64856cbbbb9a91db8dfa881f0a92e2afbad6e4bbc775a"
+      ]
+    }
+  }
+}
